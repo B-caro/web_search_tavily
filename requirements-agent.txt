@@ -1,0 +1,7 @@
+python-dotenv
+requests
+tiktoken
+pydantic
+langgraph
+langchain-core
+langchain-ibm
